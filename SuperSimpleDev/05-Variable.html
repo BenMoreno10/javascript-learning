@@ -1,0 +1,54 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variable</title>
+</head>
+<body>
+    
+        <!--2 types of value number and string-->
+    <script>
+        // let creates a new variable, Ginagamit ang let para pwedeng baguhin ang value nito kapag pinindot ang mga button.
+        // variable is the name 
+        //variable name cant start with number and cant use special character 
+        //semicolon = means end of a instructions
+
+        let variable1 = 3; // assigning value into variable
+        console.log(variable1);
+
+        let calculation = 2 + 2;
+        console.log(calculation);
+        console.log(calculation + 2);
+
+        let result = calculation + 2;
+        console.log(result);
+
+        let message = "hello";
+        console.log(message);
+
+        
+        variable1 = 5; // re-assigning value to a variable   //you dont use let to reassing because its create new variable
+        // this change the value ng variable kahit na meron ng naunang value
+        console.log(variable1);
+
+        variable1 = variable1 + 1; //you can put his own variable to increase the value
+        console.log(variable1);
+
+        const variable2 = 3;
+        var variable3 = 3;
+
+        // 3 ways to create a variable
+        // "let"
+        // "const" = but you can change value later, this value stay constant that wht its called "const"
+        // best practice  = use const kung di mona kailangan baguhin yung value may safe sya gamitin
+        // let = gamitin molang ito kung alam mong iibahin mo yung value ng variable
+
+        //"var" = can also be change later var means variable
+        // let, const, var
+
+        console.log(typeof variable1);
+        console.log(typeof message);   //typeof + variable  lalabas sa console kung anong uri ba ng variable kung number ba o string. lalabas ito sa console
+
+    </script>
+</body>
+</html>

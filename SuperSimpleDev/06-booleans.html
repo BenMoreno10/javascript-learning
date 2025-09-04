@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Booleans</title> <!--Booleans are another type of value  
+                                -there are only 2 booleans values: true and false
+                                booleans value represent whether something is true and false-->
+</head>
+<body>
+    <script> 
+        /*
+        true  //booleans dont use quotes 
+        false
+        
+        console.log(3 > 5);
+        console.log(5 == '5.00')
+
+        if (true){ //true means run the code inside the if false the code dont run
+            console.log('hello');
+        } else{
+            console.log('else'); //what code inside of if, else is called "BRANCHES"
+        }
+
+
+        const age = 15;
+
+        if(age >=16){   //dimona kailangan mag lagay ng boolean value, pwede mo na agad ilagayan kung and result ng code is boolean value  
+            console.log('you can drive');    
+        } else if (age >= 14) {
+            console.log('Almost there'); 
+        } else{
+            console.log('you cannot drive'); ///kung false and if ang mag rurun is yung else, kapag true yung if sya ang mag rurun, true or false is the condition kung ano mag rurun na code
+        }  
+        */
+        /*
+        console.log(true && false); // this a and operator && // and if checks if the 2 booleans is both true
+        console.log(0.2 >= 0 && 0.2 < 1 / 3); 
+
+        console.log(true || false); // this || operator check what side is true it its left or right
+
+        console.log(!true); // this exclamation is called not operator at babaliktarin nito kung true nakalagay sa code magiging false ang output nya its like flip     
+        */
+
+
+        /*
+        if (0) {                 // truthy and falsy values
+            console.log(truthy);    // false values includes 0 , '' , Nan , undefined, null 
+        }
+
+        const cartQuantity = 5;  
+
+        if (cartQuantity > 0 )(                     //cartQuantity = 5;. cartQuantity > 0 = truth, cartQuantity = truthy they behave the same 
+            console.log('cart has product')
+        )
+
+        console.log(!0);
+
+        console.log('text' / 5 ); //this calculation is not a number - NaN
+        
+        let variable1;
+        console.log(variable1); // underfined represent a that this variable is empty 
+
+        */
+
+        //Shortcuts for  if-Statements 
+        // Ternery operator  ?:
+        // Guard operator  &&
+        // Default operator ||
+
+        // Guard operator  &&
+        const result = 0 ? 'truthy' : 'falsy';  //this is a ternery operator similar sya sa if-statements and condition nya is the firts value  kung truth ba o false yung value 
+        console.log(result);
+
+        false && console.log('hello ');  //so if the firts value in "&&" operator is false so hindi gaganda yung kasunod na value nito kahit true paman 
+        
+        const message = 5 && 'hello'; //if the firts value is falsy "the guard operator will stop early" it will not only stop when the first value is true
+        console.log(message);
+
+        //Shortcut default operator //basta isa dito is true, tun yung kukuhanin nya
+        const currency = undefined || "USD" ; //this is called "DEFAULT OPERATOR"
+        console.log(currency); 
+
+    </script>
+    </body>
+</html>
+
+<!-- If- statements 
+    -lets us write multiple groups of code
+    and decide which code to run-->
+
+<!--Comparison Operator 
+    > greater than
+    < less tham
+    >= greater than or eqaul to
+    <=less than or equal to
+    === equal to
+    !== not equal to   -->

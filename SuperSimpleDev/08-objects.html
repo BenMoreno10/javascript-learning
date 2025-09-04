@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objects</title>
+</head>
+<body>
+    <script>
+        //What is OBJECT
+        //-- An Object groups multiple values together 
+
+       // const product = {}; //the object in this is code is the curly bracket //inside ng object is you can add a some value
+
+        //an Object is another type of value
+        /*
+    const product = {
+        name: 'socks', //group multiple values in OBJECT and the its show in console the both value
+        price: 1090  //the called on the left is called "PROPERTY"
+    };
+
+    console.log(product);
+    console.log(product.name); //makikita mo dito na pwedeng lumabas ang name lang ang gagawin lang is idadagdag mo dun sa product mo yung property name like this "product.name" 
+    console.log(product.price); 
+
+    product.name = 'cotton socks'; //if you can see pwede mo baguhin yung value ng objects gamit ang variable at property name nya na magkasama tulad ng nasa code nayan
+    console.log(product);
+
+    product.newProperty = true; //pwede ka mag add ng value gamit lang object name tulad nyan nasa code
+    console.log(product)
+
+    delete product.newProperty; //pwede mo idelete gamit ang syntax rules nayana nasa code na gilid 
+    console.log(product);
+    */
+
+    //syntax rules for objects
+    //You start with open "curly brackets" and end curly brackets
+    //name: 'socks' = the code in that left its called "PROPERTY" = ito yung nag aacces ng value sa loob ng object
+    //name: 'socks' = lahat na code nayan ay tawag is PROPERTY_VALUE PAIR" "- pwede gumawa ng maraming "PROPERTY_VALUE PAIR" sa object, iseperate molang yung iba gamit ang "COMA"
+    // console.log(product.name); = kung gusto monaman ma access yung object ilagay mo lang OBject name at yung property nya tulad ng nasa code nayan = this syntax called "DOT DONATION"
+
+
+    //WHY WE USE OBJECTS
+    // -- This make our code more organized
+    // OBJECT - let us group multiple values together 
+    // let us use multiple values together
+    
+
+    const product2 = {
+        name: 'shirt',  
+        ['delivery-time']: '1 day', //bracket notation can used by a name 
+        //bracket is optional
+        rating: {
+            stars: 4.5, //this is called NESTED OBJECT= AN OBJECT INSIDE A OBJECT, pwede mo gamitin to para mas ma organized yung value
+            count: 87 
+        },
+
+        fun: function function1(){ //makikita mona pwede ka maglagay ng function dito kasi ang FUNCTION IS VALUE DIN kaya pwede sya ipasok sa object
+            console.log('function inside a object') //Function inside a object this is called = METHOD  
+        }
+
+        //inside of obeject, we can save any type of value //This incluce NUMBER, BOOLEAN, STRINGS
+    }   
+
+    console.log(product2);
+    console.log(product2.name);//Dot notation
+    console.log(product2['name']); //This is called bracket notation -- this does the same thing dot notation
+    //Bracket Notation - lets us use properties that don't work with dot notation
+
+    //console.log(product2.delivery-time); //that dash in code don't work because javascript think that is a minus symbol- so you need to use bracket notation
+    console.log(product2['delivery-time']);
+
+    console.log(product2.rating.count); //makikita mo dito na pwede ka mag pasok ng 2 object name sa iisang line of code
+    product2.fun();
+
+    //Which one need to use 
+    //Use dot notation by default - because its shorter and easier to read
+    //for properties that don't work, use bracket notation
+
+    console.log(typeof console.log);  //If you can object din yung console nayan at yung log yun yung value na object na console 
+    console.log(typeof Math.random());//this is called built in object (provided by the language)
+
+
+    //2 More Built in Objects
+    //JSON 
+    //localStorage
+
+    //JSON - helps us work with JSON 
+    //JSON STANDS FOR (JAVASCRIPT OBJECT NOTATION)
+    //para maintindihan mo kung ano yung JSON IS TIGNAN MO SA SYNTAX - similar sa javascript object but has less features
+    //why use JSON becuase its more univerval than javascript object 
+    //We use JSON - when we send data between computers also when we store data
+    
+    //Built-in JSON object
+    //Convert:
+    //JAVASCRIPT object convert to JSON 
+    console.log(JSON.stringify(product2));//stringify is a method for json object that fucntion save inside of json object
+    //also JSON dont support function
+
+    //convert
+    //JSON to Javascript object
+    const jsonString = (JSON.stringify(product2)); //   
+    console.log(JSON.parse(jsonString)); //convert JSON to javascript object
+
+    //Next Built-in object
+    //localStorage 
+    //save values more permanently
+    //masasave lahat ng variable kahit i refresh mo ganyan gumagana is local storage
+
+    localStorage.setItem(); // local storage just support strings
+    
+    //Variable are temporary
+    //if we refresh / close the page,all variable are deleted -- parang sa rock paper scissors pag nilaro mo to masasave yung wins mo pero pag nirefresh yung page back to zero lahat
+
+    //null vs undefined
+    //null = intentionally want something to be empty
+        </script>
+</body>
+</html>

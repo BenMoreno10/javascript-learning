@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <button onclick="playerHead()"
+    >Heads</button>
+    
+    <button onclick="playerTails()"
+    >tails</button>
+    
+
+
+    <script>
+        function playerHead(){
+            const toss = pickCoin();
+
+            let result = '';
+
+
+        if(toss === 'head'){
+            result = 'You win'
+        } else if (toss === 'tails'){
+            result = 'You lose'
+        }
+    
+        alert(`You pick Head, Coin is ${toss}, ${result}`)
+        }
+
+        function playerTails(){
+            const toss = pickCoin();
+
+            let result = '';
+        if(toss === 'head'){
+            result = 'You lose'
+        } else if (toss === 'tails'){
+            result = 'You Win'
+        }
+    
+        
+
+        alert(`You pick Tails, Coin is ${toss}, ${result}`)
+        }
+
+        function pickCoin(){
+        const coinFlip = Math.random();
+
+        let toss = '';
+        
+        if (coinFlip >= 0 && coinFlip < 2 / 4) {
+            toss = 'head'; 
+        } else if (coinFlip >= 2 / 4 && coinFlip < 1) {
+            toss = 'tails'
+        }
+
+        return toss;
+
+        }
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart quantity project</title>
+</head>
+<body>
+    <p>Cart Quantity</p>
+    <button onclick="
+    console.log(`Cart Quantity: ${cartQuantity}`)"            
+    >Show Quantity</button>     <!--insert a value to a string we need to use template string, need to change single quotes to back ticks `` symbol to create template string-->
+    <button onclick="
+    cartQuantity = cartQuantity + 1;
+    console.log(`Cart Quantity: ${cartQuantity}`)"  
+    ">add to cart </button>  <!--You can also do this console.log("Cart Quantity: " + cartQuantity);, you also do  + cartQuantity and  ${cartQuantity} --> 
+
+    <button onclick=" 
+    cartQuantity += 2; //shortcut for adding a value into variable compare it to the add to cart in top button code
+    console.log(`Cart Quantity: ${cartQuantity}`)
+    ">+2</button>
+
+    <button onclick="
+    cartQuantity = cartQuantity + 3;
+    console.log(`Cart Quantity: ${cartQuantity}`)
+    ">+3</button>
+
+    <button onclick="
+    cartQuantity += 4;
+    console.log(`Cart Quantity: ${cartQuantity}`)
+    ">+4</button>
+
+    <button onclick="
+    cartQuantity += 5 ;
+    console.log(`Cart Quantity: ${cartQuantity}`)
+    ">+5</button>
+
+    <button onclick="
+    cartQuantity -= 1 ;
+    console.log(`Cart Quantity: ${cartQuantity}`)
+    ">-1</button>
+
+    <button onclick="
+    cartQuantity -=2 ;
+    console.log(`Cart Quantity: ${cartQuantity}`)   
+    ">-2</button>
+
+    <button onclick="
+    cartQuantity -= 3 ;
+    console.log(`Cart Quantity: ${cartQuantity}`)
+    ">-3</button>
+
+    <button onclick="
+    cartQuantity = 0;
+    console.log(`Cart was reset.`)
+    ">reset</button>
+
+    <script>
+        let cartQuantity = 0;
+        // naming variable, cartQuantity,  naming convention camelCase "cartQuantity" capitalize every word, except for the first word
+        //camel case is the standard naming for javascript, all variable name should use camelCase
+        // other naming convetions 
+        //camelCase = cartQuantity
+        //PascalCase = CartQuantity 
+        //kebeb-case = cart-quantity = kebeb ay hindi gumagana sa javascript pero gumagana sya sa html and css
+        //snake_case = cart_quantity
+    </script>
+</body>
+</html>
+
+<!-- Variable Re-assigning Shorcuts
++= 2    variable = variable + 2 
+-= 2    variable = variable - 2 
+*= 2    variable = variable * 2 
+/= 2    variable = variable / 2 
+++      variable = variable + 2 
+--      variable = variable - 2 
+
+-->
+

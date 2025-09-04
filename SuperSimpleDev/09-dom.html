@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body>
+    <button>Hello</button>
+    <button class="js-button">Secoond button</button>
+    <script>
+        //DOM combines JS and html together //it gives JS full control of the webpage 
+
+         console.log(document.querySelector('button').innerHTML); //innerHTML give us the HTML inside a Button  //-let us get any element from the page and put it inside the javascript
+         //the string tells javascript which html element get from the page  //like that button string that is get into element button galing sa html papaunta sa javascript    
+        //every html element has a property .innerHTML
+
+        document.querySelector('button')
+            .innerHTML = 'Changed';
+
+        const buttonElement = document.querySelector('.js-button') //pag second button naman kailangan mo na maglagay ng class sa html element at yung class name na kukunin mo = tawag dito class selector 
+        console.log(buttonElement);  
+        //.innerHTML = '';  
+        //html element are javascript object //second button is also a object //object are values and we can save them inside a variable 
+
+        /* console.log(document.title);
+        document.title = 'Changed'; 
+
+        console.log(document.body);                  //get the body html and put it inside the javascript
+        console.log(typeof document.body);
+
+        console.log(document.body.innerHTML); //innerHTML properties controls all the html inside a body 
+        document.body.innerHTML = 'Changed'; //changed inner HTML property it wil changed the HTML inside the body element
+        document.body.innerHTML =  '<button>Good Job</button>'  ;  //another feature of innerHTML is that we can replace this HTML with new html code 
+        //inner html give us control of all the HTML inside the body 
+        //one useful of body properties is innerHTML */
+
+        //method = function saved inside an object 
+
+        //The DOM combine javascript and html together 
+        //the HTML element is converted into javascript object
+
+        
+        /*document.body.innerHTML = 'hello';  // removes everything on the page and  replace the button by text hello on the page
+        document.title = 'Good job'; */  //add this change the title and replace it by Good job
+        //document object is link in the web page 
+        //document object represent / models the webpage. so this is why called "Document object Model or (DOM)"   
+
+        //SYNTAX RULE FOR DOM
+        //contains property like body and title - that we can access by dot notation  \
+
+        //document also has method 
+
+        //properthis methods we can use 
+        </script>
+    
+    <!-- Example of Built in Object -provided by javascript
+        console.log('hello');
+        Math.random();
+        JSON.stringfy(object);
+        localStorage.getItem('score')
+        
+        DOM = another built in object - document object;-->
+</body>
+</html>

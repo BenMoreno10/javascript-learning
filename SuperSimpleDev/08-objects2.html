@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        console.log('hello'.length); //String can also have a properties // lenght properties tell us how many characters or letter are in this string //so hello have 5 letters// the lenght property will be 5 
+        console.log('hello'.toUpperCase()); // the string will be capitalize using the methodd toUpperCase 
+        //string have a preperties and method beccause of auto boxing 
+
+        //object have references 
+        const object1 = {
+            message: 'hello'
+        };
+        const object2 = object1; //this is called by copy with reference
+
+        object1.message = 'Good job!';  
+        console.log(object1);
+        console.log(object2);
+
+        const object3 = {
+            message: 'Good job!'
+        };
+
+        console.log(object3 === object1);
+        console.log(object2 === object1);
+
+        const object4 = {
+            message: 'Good job!',
+            price: 799
+        };
+
+       // const message = object4.message;
+        const { message, price } =  object4; //this shortcut called "DESTRUCTURING" this is will take the message property out of object 4 and save it in variable called message
+        //this code do the same thing in the top of that code the "const message = object4.message;"
+        console.log(message);
+        console.log(price);
+        //destructuring -easier way to take properties out of an object
+
+
+        //Short hand property 
+        const object5 = {
+           // message: message //you can put variable name into property namen in the object and this is called "Short hand property"
+            message,  //you can oly just put a variable name into object 
+            //method: function function1(){
+            // console.log('method'    );
+            //}
+            method(){                   //the 'method()' this create a function just like in the top  method: function function1() this 2 is same but the shortcut called " //Shorthand method"
+                console.log('method'); //Shorthand method
+            }
+        };
+
+        console.log(object5);
+        object5.method();
+
+
+
+        //Shorthand method
+
+
+    </script>
+    
+</body>
+</html>
